@@ -45,10 +45,9 @@ A free preview shows the risk, the cost to fix and the name of every finding for
 
 ## Research history
 
-Veridence started as research on agentic (AI-assisted) review in April 2026 and was redesigned as a deterministic engine in August 2026. Both technical reports are preprints on ResearchGate; they are not peer-reviewed. Some terms in their titles ("air-gapped", "sovereignty") describe an earlier design and do not describe the hosted service today.
+Veridence started as research on agentic (AI-assisted) review in April 2026 and was redesigned as a deterministic engine in August 2026.
 
-- August 2026 report: https://www.researchgate.net/publication/404363566
-- April 2026 report (superseded): https://www.researchgate.net/publication/412115837
+The current technical report is version 3.0 (December 2026): *Deterministic Technical Due Diligence of Software: Method, Implementation and Limits of the Veridence Engine*, https://doi.org/10.5281/zenodo.24794749. It is a preprint, not peer-reviewed. It replaces the April and August 2026 reports on ResearchGate, whose accuracy figures did not come from a labelled benchmark and whose "air-gapped" and "sovereignty" terms describe an earlier design. Please cite version 3.0.
 
 The older documents in `docs/` are kept so existing links still work; each one says what has changed.
 
@@ -59,15 +58,14 @@ contact@agiphi.com · Agiphi, Inc., 30 N Gould St, Sheridan, WY 82801
 ### Citation
 
 ```bibtex
-@techreport{agi2026deterministic,
-  title={Deterministic Algorithmic Technical Due Diligence: Air-Gapped TDD, The Sovereignty Protocol, and 4-Quadrant Infrastructure Risk Quantification},
+@techreport{agi2026veridence,
+  title={Deterministic Technical Due Diligence of Software: Method, Implementation and Limits of the Veridence Engine},
   author={Agi, Precious O.},
-  institution={Agiphi, Inc.},
+  institution={Agiphi Inc.},
   year={2026},
-  month={August},
-  doi={10.13140/RG.2.2.17983.52648},
-  url={https://www.researchgate.net/publication/404363566}
+  month={December},
+  number={v3.0},
+  doi={10.5281/zenodo.24794749},
+  url={https://doi.org/10.5281/zenodo.24794749}
 }
 ```
-
-The title above is the report's published title and is kept as is for citation.

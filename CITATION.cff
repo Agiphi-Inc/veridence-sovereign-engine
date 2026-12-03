@@ -1,13 +1,14 @@
 cff-version: 1.2.0
-message: "If you cite this technical research or software architecture, please cite it as below."
+message: "If you cite this work, please cite the technical report below."
 authors:
   - family-names: "Agi"
     given-names: "Precious O."
-    affiliation: "Agiphi, Inc."
-    orcid: "https://orcid.org/0009-0004-9426-3843"
-title: "Deterministic Algorithmic Technical Due Diligence: Air-Gapped TDD, The Sovereignty Protocol, and 4-Quadrant Infrastructure Risk Quantification"
-version: 2.0.0
-date-released: 2026-08-15
+    affiliation: "Agiphi Inc."
+    orcid: "https://orcid.org/0009-0008-5223-3769"
+title: "Deterministic Technical Due Diligence of Software: Method, Implementation and Limits of the Veridence Engine"
+version: 3.0.0
+doi: 10.5281/zenodo.24794749
+date-released: 2026-12-03
 url: "https://www.veridence.agiphi.com"
 repository-code: "https://github.com/Agiphi-Inc/veridence-sovereign-engine"
 preferred-citation:
@@ -15,9 +16,12 @@ preferred-citation:
   authors:
     - family-names: "Agi"
       given-names: "Precious O."
-      affiliation: "Agiphi, Inc."
-  title: "Deterministic Algorithmic Technical Due Diligence: Air-Gapped TDD, The Sovereignty Protocol, and 4-Quadrant Infrastructure Risk Quantification"
-  institution: "Agiphi, Inc."
+      affiliation: "Agiphi Inc."
+      orcid: "https://orcid.org/0009-0008-5223-3769"
+  title: "Deterministic Technical Due Diligence of Software: Method, Implementation and Limits of the Veridence Engine"
+  institution:
+    name: "Agiphi Inc."
   year: 2026
-  month: 8
-  url: "https://www.researchgate.net/publication/404363566_Deterministic_Algorithmic_Technical_Due_Diligence_Air-Gapped_TDD_The_Sovereignty_Protocol_and_4-Quadrant_Infrastructure_Risk_F_Quantification"
+  month: 12
+  doi: 10.5281/zenodo.24794749
+  url: "https://doi.org/10.5281/zenodo.24794749"
